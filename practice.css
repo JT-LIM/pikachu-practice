@@ -2,3 +2,5 @@
 
 
 .scoreline{display:flex;align-items:center;justify-content:center;gap:28px;margin:0 0 14px}.scoreline span{display:flex;align-items:center;gap:18px;font-weight:700}.scoreline b{font-size:30px;color:#f5d647}.scoreline small{color:#a8b6ce;font-size:14px}#match-message{position:absolute;left:50%;top:20%;transform:translateX(-50%);white-space:nowrap;padding:10px 20px;border-radius:10px;background:#111b2be8;color:#ffe26b;font-size:clamp(16px,3vw,26px);font-weight:800;pointer-events:none}
+
+@media(max-width:650px){header{gap:12px;flex-wrap:wrap}.brand{gap:10px}.brand .eyebrow{font-size:11px;letter-spacing:.5px}h1{font-size:21px}#welcome p{padding:0 12px;font-size:13px}}
